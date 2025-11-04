@@ -58,6 +58,9 @@ cd && curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main
 chmod +x get_helm.sh
 ./get_helm.sh
 
+helm repo add rancher-stable https://releases.rancher.com/server-charts/stable
+helm repo update
+
 kubectl create namespace cattle-system
 
 # Install cert-manager
