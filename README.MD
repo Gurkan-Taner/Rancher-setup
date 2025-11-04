@@ -64,13 +64,13 @@ helm repo update
 kubectl create namespace cattle-system
 
 # Install cert-manager
-kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.13.0/cert-manager.crds.yaml
+kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.19.1/cert-manager.crds.yaml
 helm repo add jetstack https://charts.jetstack.io
 helm repo update
 helm install cert-manager jetstack/cert-manager \
   --namespace cert-manager \
   --create-namespace \
-  --version v1.13.0
+  --version v1.19.1
 
 # Waiting to cert-manager setup
 kubectl rollout status deployment/cert-manager -n cert-manager --timeout=5m
