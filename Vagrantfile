@@ -5,6 +5,6 @@ Vagrant.configure("2") do |config|
   config.vm.network "private_network", ip: "192.168.56.11"
 
   config.vm.provider :utm do |utm|
-    utm.memory = 4096
+    utm.memory = 6144
   end
 end
